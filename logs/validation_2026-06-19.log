@@ -50,3 +50,24 @@ dtype: int64
 2026-06-19 11:04:34,642 | INFO | ingestion | Cleaned data saved to data/cleaned/matches_2026-06-19.csv
 2026-06-19 11:04:34,754 | INFO | ingestion | Saved raw data to data/features/matches_2026-06-19.csv
 2026-06-19 11:04:34,754 | INFO | ingestion | Ingestion pipeline completed successfully
+2026-06-19 11:14:26,319 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-19 11:14:26,743 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-19 11:14:26,841 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-19.csv
+2026-06-19 11:14:26,841 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-19.csv
+2026-06-19 11:14:26,841 | INFO | validating | [VALIDATION] Starting validation...
+2026-06-19 11:14:26,869 | INFO | validation | 
+[VALIDATION WARNING] Missing values detected:
+2026-06-19 11:14:26,870 | INFO | validation | home_score    48
+away_score    48
+dtype: int64
+2026-06-19 11:14:26,888 | INFO | validating | [VALIDATION] Data is valid.
+2026-06-19 11:14:26,999 | INFO | ingestion | Validated data saved to data/validated/matches_2026-06-19.csv
+2026-06-19 11:14:26,999 | INFO | cleaning | [CLEANING] Starting cleaning process
+2026-06-19 11:14:27,001 | INFO | cleaning | Removed 48 future/unplayed matches
+2026-06-19 11:14:27,016 | INFO | cleaning | Removed 0 duplicate rows
+2026-06-19 11:14:27,020 | INFO | cleaning | Cleaning complete. Final rows: 49429
+2026-06-19 11:14:27,125 | INFO | ingestion | Saved raw data to data/cleaned/matches_2026-06-19.csv
+2026-06-19 11:14:27,125 | INFO | ingestion | Cleaned data saved to data/cleaned/matches_2026-06-19.csv
+2026-06-19 11:14:28,426 | INFO | ingestion | Saved raw data to data/features/matches_2026-06-19.csv
+2026-06-19 11:14:28,426 | INFO | ingestion | Feature data saved to data/features/matches_2026-06-19.csv
+2026-06-19 11:14:28,426 | INFO | ingestion | Ingestion pipeline completed successfully
