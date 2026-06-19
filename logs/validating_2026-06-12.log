@@ -1,0 +1,7 @@
+2026-06-12 17:01:46,395 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-12 17:01:46,402 | ERROR | ingestion | Failed to download data: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /martj42/international_results/master/results.csv (Caused by NameResolutionError("HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-06-12 17:02:25,566 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-12 17:02:42,884 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-12 17:02:42,988 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-12.csv
+2026-06-12 17:02:42,988 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-12.csv
+2026-06-12 17:02:42,988 | INFO | validating | [VALIDATION] Starting validation...

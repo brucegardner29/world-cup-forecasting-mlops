@@ -2,3 +2,7 @@
 2026-06-12 14:36:35,561 | INFO | ingestion | Downloaded dataset with 49477 rows
 2026-06-12 14:36:35,659 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-12.csv
 2026-06-12 14:36:35,659 | INFO | ingestion | Ingestion pipeline completed successfully
+2026-06-12 15:20:56,293 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-12 15:20:56,820 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-12 15:20:56,924 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-12.csv
+2026-06-12 15:20:56,925 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-12.csv

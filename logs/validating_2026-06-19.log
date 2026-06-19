@@ -1,0 +1,20 @@
+2026-06-19 10:26:19,918 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-19 10:26:20,321 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-19 10:26:20,437 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-19.csv
+2026-06-19 10:26:20,437 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-19.csv
+2026-06-19 10:26:20,437 | INFO | validating | [VALIDATION] Starting validation...
+2026-06-19 10:29:00,594 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-19 10:29:00,964 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-19 10:29:01,100 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-19.csv
+2026-06-19 10:29:01,100 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-19.csv
+2026-06-19 10:29:01,100 | INFO | validating | [VALIDATION] Starting validation...
+2026-06-19 10:31:27,312 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-19 10:31:27,824 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-19 10:31:27,956 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-19.csv
+2026-06-19 10:31:27,956 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-19.csv
+2026-06-19 10:31:27,956 | INFO | validating | [VALIDATION] Starting validation...
+2026-06-19 10:33:45,887 | INFO | ingestion | Downloading data from https://raw.githubusercontent.com/martj42/international_results/master/results.csv
+2026-06-19 10:33:46,326 | INFO | ingestion | Downloaded dataset with 49477 rows
+2026-06-19 10:33:46,435 | INFO | ingestion | Saved raw data to data/raw/matches_2026-06-19.csv
+2026-06-19 10:33:46,435 | INFO | ingestion | Raw data saved to data/raw/matches_2026-06-19.csv
+2026-06-19 10:33:46,435 | INFO | validating | [VALIDATION] Starting validation...
